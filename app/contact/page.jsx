@@ -4,6 +4,7 @@ import { useState } from "react";
 import Image from "next/image";
 import { Mail } from "lucide-react";
 import Link from "next/link";
+import { submitForm } from "../lib/submitForm";
 
 let ContactPage = () => {
   let [e, t] = useState({
@@ -100,12 +101,8 @@ let ContactPage = () => {
             className="space-y-10"
             onSubmit={async (s) => {
               s.preventDefault();
-              const res = await fetch("/api/contact/", {
-                method: "POST",
-                headers: { "Content-Type": "application/json" },
-                body: JSON.stringify(e),
-              }).catch(() => null);
-              if (!res?.ok) return alert("Sorry, your message could not be sent. Please try again.");
+              const ok = await submitForm("contact", e);
+              if (!ok) return alert("Sorry, your message could not be sent. Please try again.");
               alert("Message sent.");
               t({ firstName: "", lastName: "", email: "", phone: "", message: "", subjects: [] });
             }}

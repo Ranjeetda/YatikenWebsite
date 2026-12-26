@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { ChevronDown } from "lucide-react";
 import dynamic from "next/dynamic";
+import { submitForm } from "../../lib/submitForm";
 
 const LottieAnimation = dynamic(() => import("./LottieAnimation"), { ssr: false });
 
@@ -33,12 +34,8 @@ let Quote = () => {
         <form
           onSubmit={async (s) => {
             s.preventDefault();
-            const res = await fetch("/api/quote/", {
-              method: "POST",
-              headers: { "Content-Type": "application/json" },
-              body: JSON.stringify(e),
-            }).catch(() => null);
-            if (!res?.ok) return alert("Sorry, your request could not be sent. Please try again.");
+            const ok = await submitForm("quote", e);
+            if (!ok) return alert("Sorry, your request could not be sent. Please try again.");
             alert("Request sent.");
             t({ name: "", email: "", phone: "", company: "", service: "", message: "" });
           }}

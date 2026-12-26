@@ -3,6 +3,7 @@ import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
 import SocialIcons from "./components/custom/SocialIcons";
 import ChatWidget from "./components/chat/ChatWidget";
+import { isStatic } from "./lib/submitForm";
 
 export const metadata = {
   title: "Yatiken Software Solution",
@@ -23,7 +24,8 @@ export default function RootLayout({ children }) {
           <SocialIcons />
         </div>
         <Footer />
-        <ChatWidget />
+        {/* The chatbot needs a server, so the static build leaves it out. */}
+        {!isStatic && <ChatWidget />}
       </body>
     </html>
   );

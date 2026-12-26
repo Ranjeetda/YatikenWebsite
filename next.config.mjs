@@ -4,6 +4,8 @@ const nextConfig = {
   // Next.js app on Vercel (serverless/SSR). This enables server route
   // handlers (app/api/*) — required to host the chatbot's secret API key
   // safely. The 3D hero still works (it's client-only via dynamic ssr:false).
+  // `npm run build:static` sets STATIC_EXPORT to create ./out (no API routes).
+  output: process.env.STATIC_EXPORT === 'true' ? 'export' : undefined,
   trailingSlash: true,
   eslint: {
     // next build runs ESLint, but the FlatCompat-wrapped next/core-web-vitals

@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { MapPin, ChevronDown, Briefcase, Clock, ChevronUp } from "lucide-react";
+import { isStatic } from "../lib/submitForm";
 
 let CareersPage = () => {
   let [e, s] = useState("all"),
@@ -203,6 +204,10 @@ let CareersPage = () => {
             <form
               onSubmit={async (e) => {
                 e.preventDefault();
+                if (isStatic) {
+                  // No server to receive the resume in the static build.
+                  return alert("Please email your resume to contact@yatiken.com with the job title in the subject.");
+                }
                 const payload = new FormData();
                 Object.entries(g).forEach(([key, value]) => payload.append(key, value ?? ""));
                 payload.append("job", p.title);
