@@ -5,7 +5,7 @@ const SocialIcons = () => {
   return (
     <div className="fixed left-8 bottom-14 -translate-x-1/2 flex flex-col gap-4 z-30 opacity-100 overflow-visible">
       <Link
-        href="https://www.instagram.com/yatiken.official/"
+        href="https://www.instagram.com/yatiken.it/?utm_source=waios&utm_campaign=ig_links_cta_test_ni"
         className=" rounded-full shadow-lg border border-white/50 text-black hover:scale-125  transition"
         target="_blank"
       >

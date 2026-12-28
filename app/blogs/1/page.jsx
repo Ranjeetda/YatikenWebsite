@@ -187,7 +187,7 @@ export default function BlogPost() {
               <div className="flex gap-4 sm:gap-8 md:gap-16 mt-4 sm:mt-6 md:mt-8 justify-between sm:justify-start">
                 <a
                   className="rounded-full flex flex-col items-center text-primary hover:scale-110 transition-all duration-200"
-                  href="https://www.instagram.com/accounts/login"
+                  href="https://www.instagram.com/yatiken.it/?utm_source=waios&utm_campaign=ig_links_cta_test_ni"
                 >
                   <img
                     alt="instagram"

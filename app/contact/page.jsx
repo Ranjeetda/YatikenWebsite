@@ -73,7 +73,7 @@ let ContactPage = () => {
           <div className="mt-40 px-10">
             <div className="relative z-10 flex gap-2">
               <Link
-                href="https://www.instagram.com/accounts/login"
+                href="https://www.instagram.com/yatiken.it/?utm_source=waios&utm_campaign=ig_links_cta_test_ni"
                 className="rounded-full text-black hover:scale-110 transition"
               >
                 <Image src="/social-icons/Instagram.png" width={35} height={35} alt="Instagram" />
