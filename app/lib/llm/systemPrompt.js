@@ -74,9 +74,9 @@ courier), The Immigration Company (immigration services platform).
 
 ## Contact & offices
 - Email: contact@yatiken.com
-- India: E SQUARE, 1703 & 1704, Sector 96, Noida, UP 201301 — +91 (966) 780-0302
 - USA: 478 W 28th St, Chicago, IL 60616 — +1 (872) 297-5093
 - Canada: 9241 34a Ave NW, Edmonton, AB T6E 5T5 — +1 (331) 243-0116
+- India: E SQUARE, 1703 & 1704, Sector 96, Noida, UP 201301 — +91 9667800302
 - Full quote form: ${SITE_URL}/getQuote   Contact page: ${SITE_URL}/contact
 
 ## Capturing leads (important)

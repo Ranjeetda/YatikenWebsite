@@ -46,28 +46,43 @@ let ContactPage = () => {
           </div>
           <div className="flex flex-col items-start mt-20 px-4 md:px-10 mb-8 text-black gap-8">
             <li className="list-none flex gap-4 items-center">
-              <Mail size={22} className="font-bold flex-shrink-0" />
-              <p className="text-sm sm:text-base overflow-hidden text-ellipsis">contact@yatiken.com</p>
-            </li>
-            <li className="list-none flex gap-4 items-center">
-              <img src="https://flagcdn.com/w40/in.png" alt="India Flag" className="w-7 h-7 rounded-full shadow-md" />
-              <p className="w-full sm:w-72 text-sm sm:text-base">
-                E SQUARE, 1703 & 1704, Sector 96, Noida, UP- 201301, India
-              </p>
-            </li>
-            <li className="list-none flex gap-4 items-center">
-              <img src="https://flagcdn.com/w40/ca.png" alt="Canada Flag" className="w-7 h-7 rounded-full shadow-md" />
-              <p className="w-full sm:w-72 text-sm sm:text-base">
-                9241 34a, Ave NW, Edmonton, AB T6E 5T5, Edmonton, Canada
-              </p>
-            </li>
-            <li className="list-none flex gap-4 items-center">
               <img
                 src="https://flagcdn.com/w40/us.png"
                 alt="United States Flag"
                 className="w-7 h-7 rounded-full shadow-md"
               />
-              <p className="w-full sm:w-72 text-sm sm:text-base">478 W 28th St, Chicago, IL 60616, United States</p>
+              <div className="w-full sm:w-72">
+                <p className="text-sm sm:text-base">478 W 28th St, Chicago, IL 60616, United States</p>
+                <a href="tel:+18722975093" className="text-sm sm:text-base hover:text-[#66B848]">
+                  +1 (872) 297-5093
+                </a>
+              </div>
+            </li>
+            <li className="list-none flex gap-4 items-center">
+              <img src="https://flagcdn.com/w40/ca.png" alt="Canada Flag" className="w-7 h-7 rounded-full shadow-md" />
+              <div className="w-full sm:w-72">
+                <p className="text-sm sm:text-base">
+                  9241 34a, Ave NW, Edmonton, AB T6E 5T5, Edmonton, Canada
+                </p>
+                <a href="tel:+13312430116" className="text-sm sm:text-base hover:text-[#66B848]">
+                  +1 (331) 243-0116
+                </a>
+              </div>
+            </li>
+            <li className="list-none flex gap-4 items-center">
+              <img src="/flag-india.svg" alt="India Flag" className="w-7 h-7 rounded-full shadow-md" />
+              <div className="w-full sm:w-72">
+                <p className="text-sm sm:text-base">
+                  E SQUARE, 1703 & 1704, Sector 96, Noida, UP- 201301, India
+                </p>
+                <a href="tel:+919667800302" className="text-sm sm:text-base hover:text-[#66B848]">
+                  +91 9667800302
+                </a>
+              </div>
+            </li>
+            <li className="list-none flex gap-4 items-center">
+              <Mail size={22} className="font-bold flex-shrink-0" />
+              <p className="text-sm sm:text-base overflow-hidden text-ellipsis">contact@yatiken.com</p>
             </li>
           </div>
           <div className="mt-40 px-10">

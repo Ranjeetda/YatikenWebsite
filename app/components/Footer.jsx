@@ -98,28 +98,13 @@ let Footer = () => {
             </h3>
             <div className="space-y-4 text-sm">
               <div className="flex items-center gap-3">
-                <Link href="https://maps.app.goo.gl/iafyZFaTwV49EbCE8" target="_blank">
-                  <Image src="/flag-india.svg" width={25} height={25} alt="India" />
-                </Link>
-                <div>
-                  <Link href="https://maps.app.goo.gl/DGTECxC4To8vdnGX9" target="_blank">
-                    <p className="text-gray-300">
-                      <strong>India</strong>
-                    </p>
-                  </Link>
-                  <a href="tel:+919667800302" className="hover:text-yellow-400 transition-colors text-gray-300 text-sm">
-                    +91 (966) 780-0302
-                  </a>
-                </div>
-              </div>
-              <div className="flex items-center gap-3">
                 <Link href="https://maps.app.goo.gl/6NT5krrFtpU4BUsE8" target="_blank">
                   <Image src="/flag-united-states.svg" width={25} height={25} alt="USA" />
                 </Link>
                 <div>
                   <Link href="https://maps.app.goo.gl/6NT5krrFtpU4BUsE8" target="_blank">
                     <p className="text-gray-300">
-                      <strong>USA Chicago</strong>
+                      <strong>USA, Chicago</strong>
                     </p>
                   </Link>
                   <a href="tel:+18722975093" className="hover:text-yellow-400 transition-colors text-gray-300 text-sm">
@@ -139,6 +124,21 @@ let Footer = () => {
                   </Link>
                   <a href="tel:+13312430116" className="hover:text-yellow-400 transition-colors text-gray-300 text-sm">
                     +1 (331) 243-0116
+                  </a>
+                </div>
+              </div>
+              <div className="flex items-center gap-3">
+                <Link href="https://maps.app.goo.gl/iafyZFaTwV49EbCE8" target="_blank">
+                  <Image src="/flag-india.svg" width={25} height={25} alt="India" />
+                </Link>
+                <div>
+                  <Link href="https://maps.app.goo.gl/DGTECxC4To8vdnGX9" target="_blank">
+                    <p className="text-gray-300">
+                      <strong>India</strong>
+                    </p>
+                  </Link>
+                  <a href="tel:+919667800302" className="hover:text-yellow-400 transition-colors text-gray-300 text-sm">
+                    +91 9667800302
                   </a>
                 </div>
               </div>
